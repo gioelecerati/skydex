@@ -179,6 +179,12 @@ Dynamical classes come from the osculating orbits, plus short integrations for t
 ## Confidence
 The orbits are well determined (≥ 2 oppositions). The identification check is a judgment based on counted orbit fits against the MPC catalogs. Some objects may have been designated by others after my check.
 
+Eight objects of this catalog were found independently by others, who reported them to the MPC first or on the same day; they should be credited to them:
+- Paul Barbaste ([decam-archive-tnos-mpc-2026-11-15](https://skydex.org/decam-archive-tnos-mpc-2026-11-15) and later findings): GCT0438 = PBT08 (MPC 2026-11-07), GCT0124 = PBFP08, GCT0261 = PBFE61, GCT0308 = PBFE27 (MPC 2026-11-15), GCT0253 = PBQ3P13, GCT0254 = PBQ3P08 (MPC 2026-11-17).
+- Nassim Louissi: GCT0463 = VRG52A (MPC 2026-12-10).
+- Marce Coll: GCT0280 = MC-KBO01, linked from isolated tracklets and sent to the MPC on 2026-12-10, the same day as my positions.
+Each match was checked position by position (same-night rows within 5″). My later report of GCT0124 added its 2020–2024 DECam positions.
+
 ## Left out
 - Mean anomalies, epochs and the measured positions are not published here, except for the lead object and for the objects whose positions have been sent to the MPC (ADES files attached, exactly as sent). The other objects keep their astrometry until it is submitted.
 - Objects with a single opposition or an undetermined orbit (38) are not included.
@@ -204,3 +210,4 @@ AI disclosure: the search, the fits and the checks were run with AI agents (Clau
 - 2026-12-10: added the ADES files sent to the MPC on 2026-12-10 (submissions 2026-12-10T21:03:47.566_0000COaO; 6 objects). MPC count updated to 118 of 407.
 - 2026-12-11: added the ADES files sent to the MPC on 2026-12-10/11 (submissions 2026-12-10T23:06:10.616_0000CObS, 2026-12-10T23:06:12.432_0000CObT, 2026-12-10T22:14:16.006_0000CObD, 2026-12-11T01:39:30.935_0000CObh, 2026-12-11T01:44:55.475_0000CObj, 2026-12-11T01:44:56.906_0000CObk, 2026-12-11T01:56:42.645_0000CObo, 2026-12-11T02:30:01.951_0000COc2, 2026-12-11T02:44:17.634_0000COcA, 2026-12-11T06:47:36.448_0000COdX, 2026-12-11T06:54:28.168_0000COdb, 2026-12-11T06:54:30.885_0000COdc, 2026-12-11T06:54:34.038_0000COdd, 2026-12-11T06:54:37.087_0000COde, 2026-12-11T06:54:39.982_0000COdg, 2026-12-11T07:17:10.243_0000COdr, 2026-12-11T07:17:15.858_0000COdt; 122 objects). MPC count updated to 180 of 407.
 - 2026-12-11: removed the ADES file of submission 2026-12-10T20:43:36.041_0000COaE, which the MPC rejected (more than 99 observation blocks); its rows were resent as 2026-12-10T23:06:10.616_0000CObS and 2026-12-10T23:06:12.432_0000CObT (attached), with 3 rows that matched other observers' unidentified tracklets left out.
+- 2026-12-11: credited the eight objects found independently by P. Barbaste, N. Louissi and M. Coll (section Confidence).
