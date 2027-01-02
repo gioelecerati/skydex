@@ -15660,6 +15660,10 @@
       "at": "2026-12-23T18:18:16Z",
       "sha": "c7e61c2"
     },
+    "tic-102075319-triple": {
+      "at": "2027-01-02T20:41:43Z",
+      "sha": "9ec18b7"
+    },
     "tic-102613566-red-dwarf-dipper": {
       "at": "2026-12-23T05:00:19Z",
       "sha": "923a8a6"
@@ -34292,7 +34296,8 @@
     "6982": "/toi-2979-01-high-ruwe-blend-flag",
     "6983": "/lsst-313972153272762446-variable-transient",
     "6984": "/exoplanet-archive-cks7-stellar-density-unit",
-    "6985": "/gaia-dr4-orbit-columns"
+    "6985": "/gaia-dr4-orbit-columns",
+    "6986": "/tic-102075319-triple"
   },
   "verifications": {
     "jws059": [
