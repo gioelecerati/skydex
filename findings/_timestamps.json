@@ -2008,6 +2008,10 @@
       "at": "2026-12-19T15:33:21Z",
       "sha": "e3ed704"
     },
+    "desi-dr2-speed-minimum": {
+      "at": "2027-01-02T20:21:15Z",
+      "sha": "e814d2a"
+    },
     "desi-galex-lyc-leaker-null-and-green-peas": {
       "at": "2026-12-20T21:31:20Z",
       "sha": "994335d"
@@ -8463,6 +8467,10 @@
     "hip-64443-b": {
       "at": "2026-12-11T06:31:22Z",
       "sha": "588ecb9"
+    },
+    "hip-67522-flares-do-not-follow-planet": {
+      "at": "2027-01-02T20:21:38Z",
+      "sha": "f15fba2"
     },
     "hip-7743-b-candidate": {
       "at": "2026-12-24T20:55:31Z",
@@ -18632,6 +18640,10 @@
       "at": "2027-01-02T02:59:35Z",
       "sha": "72dc556"
     },
+    "webb-galaxies-no-preferred-spin-direction": {
+      "at": "2027-01-02T20:21:38Z",
+      "sha": "f15fba2"
+    },
     "webb-nircam-false-motion": {
       "at": "2026-12-28T08:54:51Z",
       "sha": "e300f74"
@@ -24697,6 +24709,10 @@
     "tic-333716609/older-eclipse-seasons": {
       "at": "2026-12-26T14:30:26Z",
       "sha": "2176e70"
+    },
+    "tic-333868181-triple/gaia-speeds-of-both-stars-confirm-the-triple": {
+      "at": "2027-01-02T20:21:09Z",
+      "sha": "417860d"
     },
     "tic-337134552-eclipsing-red-dwarfs/gaia-spectra-show-the-second-star-and-give-masses": {
       "at": "2026-12-31T05:06:30Z",
@@ -34261,7 +34277,10 @@
     "6975": "/rr-lyrae-stars-rarely-fall-silent",
     "6976": "/kic-6775861-3d",
     "6977": "/210p-christensen-jwst-spherex-gaseous-water#followup-water-and-carbon-dioxide-in-numbers",
-    "6978": "/hd-95515-seven-giants-hidden-companions"
+    "6978": "/hd-95515-seven-giants-hidden-companions",
+    "6979": "/desi-dr2-speed-minimum",
+    "6980": "/hip-67522-flares-do-not-follow-planet",
+    "6981": "/tic-333868181-triple#followup-gaia-speeds-of-both-stars-confirm-the-triple"
   },
   "verifications": {
     "jws059": [
