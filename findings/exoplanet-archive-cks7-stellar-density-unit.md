@@ -19,7 +19,7 @@ known_check:
     - "NASA ADS"
     - "The archive's list of discrepancies with the literature"
     - "One web search and one Zenodo search"
-  result: "We found no erratum and no note of this. The journal's own page was not opened."
+  result: "We found no erratum and no note at the archive. Munim Technologies reported the same unit error on 14 October 2026 (DOI 10.5281/zenodo.24578556), before this entry. The journal's own page was not opened."
 ---
 
 ## Plain-language summary
