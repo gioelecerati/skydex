@@ -1,0 +1,18 @@
+{
+  "share_ensemble_0": 0.04300974512743628,
+  "share_ensemble_1": 0.03693465767116442,
+  "share_pooled": 0.03997220139930035,
+  "best_lnP_node0": 2081.853145761656,
+  "best_lnP_node1": 2077.3315324400305,
+  "median_beta_G_node0": 0.7829452093833423,
+  "median_beta_G_node1": 0.020450847928827898,
+  "retained_rows": 128064,
+  "retained_saved_steps": 1334,
+  "retrograde": 0.0,
+  "mutual_deg_q95": 2.5996958767549803,
+  "inner_dwarf_sequence_offset_mag": {
+    "q16": -0.5242426047136826,
+    "q50": -0.19741028945042371,
+    "q84": 0.1652556435796697
+  }
+}
