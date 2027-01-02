@@ -1,0 +1,13 @@
+55daa29f71f344c8de4064969b5812d6cb3a9b851efae0bef004ac9d5f6740c0
+#CATALOGUE 2.9.0
+PSRJ     J1124-5916                    cmg+02 
+PMRA     -17                      6    lppg22
+PMDEC    -12                      4    lppg22
+DIST_A   5.0                           vwc+12
+DIST_AMN 3.0                           vwc+12
+DIST_AMX 8.0                           vwc+12
+PSRJ     J1809-2332                    aaa+09c 
+PMRA     12                       3    dr26 
+PMDEC    -6                       3    dr26 
+DIST_AMN 0.47                          wan11
+DIST_AMX 1.29                          wan11

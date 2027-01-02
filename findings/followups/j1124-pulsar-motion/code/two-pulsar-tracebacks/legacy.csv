@@ -1,0 +1,9 @@
+field,filtered,order,updated,n,nonzero,at_least_0p1pct
+1124,0,archive,False,30529,1,0
+1124,1,archive,False,19163,1,0
+1124,1,archive,True,19163,0,0
+1809,0,archive,False,24131,759,467
+1809,1,archive,False,18810,624,385
+1809,1,archive,True,18810,261,174
+1809,1,sorted,False,18810,644,380
+1809,1,sorted,True,18810,279,181
