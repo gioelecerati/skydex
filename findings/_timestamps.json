@@ -8284,6 +8284,10 @@
       "at": "2027-01-02T07:50:32Z",
       "sha": "ffa7f8b"
     },
+    "hd-95515-seven-giants-hidden-companions": {
+      "at": "2027-01-02T20:19:29Z",
+      "sha": "416f793"
+    },
     "hd-95872-b-gaia-dr4-true-mass": {
       "at": "2026-12-27T22:45:08Z",
       "sha": "6e6dbc6"
@@ -34256,7 +34260,8 @@
     "6974": "/roman-1028-red-star-two-hour-variation#followup-close-pair-fits-single-star-at-break-up",
     "6975": "/rr-lyrae-stars-rarely-fall-silent",
     "6976": "/kic-6775861-3d",
-    "6977": "/210p-christensen-jwst-spherex-gaseous-water#followup-water-and-carbon-dioxide-in-numbers"
+    "6977": "/210p-christensen-jwst-spherex-gaseous-water#followup-water-and-carbon-dioxide-in-numbers",
+    "6978": "/hd-95515-seven-giants-hidden-companions"
   },
   "verifications": {
     "jws059": [
