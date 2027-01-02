@@ -34297,7 +34297,8 @@
     "6983": "/lsst-313972153272762446-variable-transient",
     "6984": "/exoplanet-archive-cks7-stellar-density-unit",
     "6985": "/gaia-dr4-orbit-columns",
-    "6986": "/tic-102075319-triple"
+    "6986": "/tic-102075319-triple",
+    "6987": "/hip-98645-71d"
   },
   "verifications": {
     "jws059": [
