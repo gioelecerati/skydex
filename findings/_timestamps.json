@@ -34290,7 +34290,9 @@
     "6980": "/hip-67522-flares-do-not-follow-planet",
     "6981": "/tic-333868181-triple#followup-gaia-speeds-of-both-stars-confirm-the-triple",
     "6982": "/toi-2979-01-high-ruwe-blend-flag",
-    "6983": "/lsst-313972153272762446-variable-transient"
+    "6983": "/lsst-313972153272762446-variable-transient",
+    "6984": "/exoplanet-archive-cks7-stellar-density-unit",
+    "6985": "/gaia-dr4-orbit-columns"
   },
   "verifications": {
     "jws059": [
