@@ -67,7 +67,7 @@ known_check:
     - "Gaia DR4 known-issues page (updated 2026-12-21)"
     - "Gaia DR4 papers on single-lined binaries (arXiv:2612.07386) and on the alternative orbits (arXiv:2612.02820)"
     - "Skydex findings; arXiv, Zenodo and Crossref searches"
-  result: "We found no statement that the column holds M1 sin^3 i on SB2 rows, and none that correlation coefficients can leave the range -1 to 1."
+  result: "We found no statement that the column holds M1 sin^3 i on SB2 rows. Section 19.7.1 of the DR4 documentation reports coefficients outside -1 to 1 for 294 sources in nss_multiple_orbits; we found nothing on the other 1,169 rows or on the 95 without flag bit 40."
 reported_to: "not yet"
 viewer: data-plot
 viewer_data:
