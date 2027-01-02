@@ -1,0 +1,4 @@
+T 7844 and 5220 K: light share of the faint star 0.066
+T 8086 and 5074 K: light share of the faint star 0.057
+T 7602 and 5366 K: light share of the faint star 0.077
+from the finding's TESS brightness ratio: 0.061

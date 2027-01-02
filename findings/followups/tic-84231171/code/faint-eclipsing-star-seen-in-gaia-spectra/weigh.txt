@@ -1,0 +1,31 @@
+K2 148.1 gain 16.7 strength 0.0275 K1 75.97 slow 12.61
+  template 4534 K: K2 148.7 gain 18.6 strength 0.030
+  template 4834 K: K2 148.1 gain 16.7 strength 0.027
+  template 5042 K: K2 145.4 gain 14.5 strength 0.024
+  template 5243 K: K2 143.9 gain 13.5 strength 0.024
+  template 5292 K: K2 144.0 gain 13.2 strength 0.023
+  template 5360 K: K2 152.5 gain 13.0 strength 0.026
+  template 5564 K: K2 145.0 gain 12.6 strength 0.024
+  template 5816 K: K2 147.5 gain 13.6 strength 0.029
+  rotation 5: K2 144.0 gain 16.0 strength 0.026
+  rotation 21: K2 148.1 gain 16.7 strength 0.027
+  rotation 35: K2 149.6 gain 16.9 strength 0.029
+  rotation 50: K2 147.4 gain 16.8 strength 0.031
+  template shift -25.0: K2 128.4 gain 16.5
+  template shift -15.0: K2 135.4 gain 17.2
+  template shift -10.0: K2 139.6 gain 17.0
+  template shift -4.6: K2 148.1 gain 16.7
+  template shift 0.0: K2 153.2 gain 16.5
+  template shift 5.0: K2 155.9 gain 16.0
+  template shift 15.0: K2 160.5 gain 13.6
+  filter 5 to 250: K2 150.6 gain 34.9 strength 0.031
+  filter 8 to 250: K2 149.8 gain 28.9 strength 0.030
+  filter 16 to 250: K2 147.6 gain 12.6 strength 0.027
+  filter 20 to 250: K2 147.6 gain 6.9 strength 0.026
+  filter 12 to 120: K2 149.6 gain 17.3 strength 0.028
+  filter 12 to 400: K2 147.4 gain 17.1 strength 0.028
+visits drawn again: K2 median 145.3, 16-84% 122.6 to 162.4; K1 75.96 +- 1.14; strength 0.028 +- 0.005
+masses of the two eclipsing stars: 1.66 (1.08 to 2.06) and 0.852 (0.669 to 0.967); ratio 0.513 (0.466 to 0.620)
+speeds dealt to wrong visits, best gain over all K2: median 3.9 95% 8.7 most 15.8; as good as real: 0 of 400
+planted at 150: K2 149.3 +- 10.1 gain 17.9 +- 6.6
+nothing planted: gain mean 0.9 most 4.7

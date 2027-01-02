@@ -1,0 +1,2 @@
+motions alone (16%, best, 84%) Aa 1.15 1.28 1.57 | Ab 0.68 0.72 0.81 | third 0.40 0.43 0.49 | K2 127 133 145 | misfit at 1.718 above best: 3.1
+motions and spectra (16%, best, 84%) Aa 1.18 1.32 1.59 | Ab 0.69 0.74 0.82 | third 0.41 0.44 0.50 | K2 128 134 146 | misfit at 1.718 above best: 2.8

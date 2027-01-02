@@ -1,0 +1,8 @@
+TVS None misfit 183.56 times 104.9 speeds 33.7 positions 44.7 mA 1.283 mB 0.726 mC 0.434 K1 75.15 K2 132.9 e_out 0.0645 Pout 55.5836 i_out 80.12 dnode 0.42 e_in 0.00308
+TVS 0.9 misfit 190.18 times 113.8 speeds 32.2 positions 44.0 mA 0.900 mB 0.593 mC 0.341 K1 74.85 K2 113.6 e_out 0.0654 Pout 55.5822 i_out 79.57 dnode 0.50 e_in 0.00255
+TVS 1.1 misfit 184.68 times 107.4 speeds 32.8 positions 44.4 mA 1.100 mB 0.665 mC 0.392 K1 75.05 K2 124.2 e_out 0.0646 Pout 55.5832 i_out 79.85 dnode 0.44 e_in 0.00283
+TVS 1.3 misfit 183.57 times 104.8 speeds 33.8 positions 44.8 mA 1.300 mB 0.731 mC 0.438 K1 75.15 K2 133.6 e_out 0.0645 Pout 55.5836 i_out 80.14 dnode 0.42 e_in 0.00311
+TVS 1.5 misfit 184.52 times 104.4 speeds 34.9 positions 45.1 mA 1.500 mB 0.793 mC 0.480 K1 75.20 K2 142.2 e_out 0.0649 Pout 55.5836 i_out 80.46 dnode 0.41 e_in 0.00336
+TVS 1.7 misfit 186.47 times 105.2 speeds 35.9 positions 45.3 mA 1.700 mB 0.852 mC 0.519 K1 75.22 K2 150.0 e_out 0.0655 Pout 55.5834 i_out 80.79 dnode 0.40 e_in 0.00360
+TVS 1.9 misfit 188.85 times 106.6 speeds 36.8 positions 45.4 mA 1.900 mB 0.908 mC 0.555 K1 75.22 K2 157.3 e_out 0.0662 Pout 55.5829 i_out 81.14 dnode 0.39 e_in 0.00383
+TVS 2.2 misfit 192.68 times 109.2 speeds 37.9 positions 45.5 mA 2.200 mB 0.988 mC 0.606 K1 75.20 K2 167.4 e_out 0.0675 Pout 55.5820 i_out 81.70 dnode 0.37 e_in 0.00416

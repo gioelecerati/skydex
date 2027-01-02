@@ -1,0 +1,8 @@
+template 4534 K: best K2 145 shift -10 strength 0.030 gain 19 | best elsewhere (K2 away from 150) 13 | typical scatter 3.6
+template 4834 K: best K2 135 shift -15 strength 0.028 gain 17 | best elsewhere (K2 away from 150) 14 | typical scatter 3.7
+template 5042 K: best K2 130 shift -15 strength 0.024 gain 15 | best elsewhere (K2 away from 150) 13 | typical scatter 3.7
+template 5243 K: best K2 130 shift -15 strength 0.024 gain 14 | best elsewhere (K2 away from 150) 13 | typical scatter 3.7
+template 5292 K: best K2 130 shift -15 strength 0.024 gain 14 | best elsewhere (K2 away from 150) 13 | typical scatter 3.7
+template 5360 K: best K2 130 shift -20 strength 0.026 gain 14 | best elsewhere (K2 away from 150) 13 | typical scatter 3.7
+template 5564 K: best K2 130 shift -20 strength 0.025 gain 14 | best elsewhere (K2 away from 150) 13 | typical scatter 3.7
+template 5816 K: best K2 130 shift -20 strength 0.029 gain 14 | best elsewhere (K2 away from 150) 13 | typical scatter 3.7
