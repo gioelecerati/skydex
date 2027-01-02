@@ -10024,6 +10024,10 @@
       "at": "2026-12-16T04:13:40Z",
       "sha": "384d61b"
     },
+    "lsst-313972153272762446-variable-transient": {
+      "at": "2027-01-02T20:31:47Z",
+      "sha": "9f73958"
+    },
     "ltt-1445-a-c-jwst": {
       "at": "2026-12-11T03:54:25Z",
       "sha": "c6304d8"
@@ -16923,6 +16927,10 @@
     "toi-2758-gaia-tess-period-test": {
       "at": "2026-12-30T18:11:55Z",
       "sha": "019de59"
+    },
+    "toi-2979-01-high-ruwe-blend-flag": {
+      "at": "2027-01-02T20:31:07Z",
+      "sha": "6167a68"
     },
     "toi-3185-toi-2526-two-giants-weighed": {
       "at": "2026-12-31T21:51:59Z",
@@ -34280,7 +34288,9 @@
     "6978": "/hd-95515-seven-giants-hidden-companions",
     "6979": "/desi-dr2-speed-minimum",
     "6980": "/hip-67522-flares-do-not-follow-planet",
-    "6981": "/tic-333868181-triple#followup-gaia-speeds-of-both-stars-confirm-the-triple"
+    "6981": "/tic-333868181-triple#followup-gaia-speeds-of-both-stars-confirm-the-triple",
+    "6982": "/toi-2979-01-high-ruwe-blend-flag",
+    "6983": "/lsst-313972153272762446-variable-transient"
   },
   "verifications": {
     "jws059": [
